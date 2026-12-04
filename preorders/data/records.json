@@ -3623,6 +3623,25 @@
       "hasDeezerPreview": true
     },
     {
+      "artist": "SLAPSTICKERS",
+      "title": "DER PEFFERKUCHENMANN/MERRY CHRISTMAS EVERYONE",
+      "format": "7\"",
+      "label": "SMITH & MILLER",
+      "releaseDate": "2026-12-18",
+      "store": "Cargo Records",
+      "url": "https://www.cargo-records.de/en/item/180156/katalog_art.123.html",
+      "imageUrl": "https://www.cargo-records.de/img/cover/no-cover.png",
+      "genre": "Ska",
+      "stores": [
+        {
+          "store": "Cargo Records",
+          "url": "https://www.cargo-records.de/en/item/180156/katalog_art.123.html"
+        }
+      ],
+      "itunesPreviewUrl": "",
+      "hasDeezerPreview": true
+    },
+    {
       "artist": "NEVER YOUNG BEACH",
       "title": "Dayo",
       "format": "7\"",
@@ -14935,5 +14954,5 @@
       "hasDeezerPreview": false
     }
   ],
-  "updatedAt": "2026-12-03T23:33:34.287Z"
+  "updatedAt": "2026-12-04T12:47:43.899Z"
 }
