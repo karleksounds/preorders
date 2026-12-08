@@ -12418,6 +12418,25 @@
       "itunesPreviewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/24/e5/bc/24e5bcfc-185e-306c-ed8d-65e37a454521/mzaf_11340305938870716244.plus.aac.p.m4a"
     },
     {
+      "artist": "FU MANCHU",
+      "title": "CALIFORNIA CROSSING (25TH ANNIVERSARY ED. EL CAMINO SANDS)",
+      "format": "LP",
+      "label": "AT THE DOJO",
+      "releaseDate": "2026-11-13",
+      "store": "Cargo Records",
+      "url": "https://www.cargo-records.de/en/item/179133/katalog_art.123.html",
+      "imageUrl": "https://www.cargo-records.de/cover/00179133.jpg",
+      "genre": "",
+      "stores": [
+        {
+          "store": "Cargo Records",
+          "url": "https://www.cargo-records.de/en/item/179133/katalog_art.123.html"
+        }
+      ],
+      "itunesPreviewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/a0/59/d0/a059d05e-bd95-1bc6-b241-9fd4fe175eb7/mzaf_11655052284169168726.plus.aac.p.m4a",
+      "hasDeezerPreview": false
+    },
+    {
       "artist": "Joe GLASS",
       "title": "Snakewards",
       "format": "LP",
@@ -14954,5 +14973,5 @@
       "hasDeezerPreview": false
     }
   ],
-  "updatedAt": "2026-12-07T06:00:19.304Z"
+  "updatedAt": "2026-12-08T09:41:38.498Z"
 }
