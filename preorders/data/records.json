@@ -5061,6 +5061,25 @@
       "hasDeezerPreview": false
     },
     {
+      "artist": "FINNIGAN, KELLY",
+      "title": "A JOYFUL SOUND (WHITE ELEPHANT RANDOM COL. VINYL)",
+      "format": "LP",
+      "label": "COLEMINE RECORDS",
+      "releaseDate": "2026-12-11",
+      "store": "Cargo Records",
+      "url": "https://www.cargo-records.de/en/item/179623/katalog_art.123.html",
+      "imageUrl": "https://www.cargo-records.de/cover/00179623.jpg",
+      "genre": "",
+      "stores": [
+        {
+          "store": "Cargo Records",
+          "url": "https://www.cargo-records.de/en/item/179623/katalog_art.123.html"
+        }
+      ],
+      "itunesPreviewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/c9/be/87/c9be8731-8e84-47d7-b0f4-ff27223e551f/mzaf_11611488288386031878.plus.aac.p.m4a",
+      "hasDeezerPreview": false
+    },
+    {
       "artist": "Jamie WOON",
       "title": "Mirrorwriting (reissue)",
       "format": "LP",
@@ -14973,5 +14992,5 @@
       "hasDeezerPreview": false
     }
   ],
-  "updatedAt": "2026-12-08T09:41:38.498Z"
+  "updatedAt": "2026-12-09T09:22:05.234Z"
 }
