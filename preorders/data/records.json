@@ -3701,6 +3701,25 @@
       "hasDeezerPreview": false
     },
     {
+      "artist": "VARIOUS",
+      "title": "IRGENDWAS MIT WEIHNACHTEN",
+      "format": "LP",
+      "label": "KAPITÄN PLATTE",
+      "releaseDate": "2026-12-12",
+      "store": "Cargo Records",
+      "url": "https://www.cargo-records.de/en/item/179500/katalog_art.123.html",
+      "imageUrl": "https://www.cargo-records.de/cover/00179500.jpg",
+      "genre": "",
+      "stores": [
+        {
+          "store": "Cargo Records",
+          "url": "https://www.cargo-records.de/en/item/179500/katalog_art.123.html"
+        }
+      ],
+      "itunesPreviewUrl": "",
+      "hasDeezerPreview": false
+    },
+    {
       "artist": "Erykah Badu / The Alchemist",
       "title": "Before the World Blows",
       "format": "LP",
@@ -14992,5 +15011,5 @@
       "hasDeezerPreview": false
     }
   ],
-  "updatedAt": "2026-12-10T12:47:32.920Z"
+  "updatedAt": "2026-12-11T13:29:08.488Z"
 }
