@@ -12475,6 +12475,25 @@
       "hasDeezerPreview": false
     },
     {
+      "artist": "BE PRESENT ART GROUP",
+      "title": "THE REMEMBERING",
+      "format": "LP",
+      "label": "MISSISSIPPI RECORDS",
+      "releaseDate": "2026-11-13",
+      "store": "Cargo Records",
+      "url": "https://www.cargo-records.de/en/item/179140/katalog_art.123.html",
+      "imageUrl": "https://www.cargo-records.de/cover/00179140.jpg",
+      "genre": "Jazz/Blues",
+      "stores": [
+        {
+          "store": "Cargo Records",
+          "url": "https://www.cargo-records.de/en/item/179140/katalog_art.123.html"
+        }
+      ],
+      "itunesPreviewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b6/53/b4/b653b43e-ac45-8754-20c3-eb00d860633e/mzaf_10011962189875405710.plus.aac.p.m4a",
+      "hasDeezerPreview": false
+    },
+    {
       "artist": "Joe GLASS",
       "title": "Snakewards",
       "format": "LP",
@@ -15011,5 +15030,5 @@
       "hasDeezerPreview": false
     }
   ],
-  "updatedAt": "2026-12-11T13:29:08.488Z"
+  "updatedAt": "2026-12-12T13:34:20.531Z"
 }
