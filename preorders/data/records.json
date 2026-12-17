@@ -3642,6 +3642,25 @@
       "hasDeezerPreview": true
     },
     {
+      "artist": "RATS, THE",
+      "title": "INTERMITTENT SIGNALS",
+      "format": "LP",
+      "label": "MISSISSIPPI RECORDS",
+      "releaseDate": "2026-12-18",
+      "store": "Cargo Records",
+      "url": "https://www.cargo-records.de/en/item/180094/katalog_art.123.html",
+      "imageUrl": "https://www.cargo-records.de/cover/00180094.jpg",
+      "genre": "",
+      "stores": [
+        {
+          "store": "Cargo Records",
+          "url": "https://www.cargo-records.de/en/item/180094/katalog_art.123.html"
+        }
+      ],
+      "itunesPreviewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/0f/c5/11/0fc51141-0478-3d24-2cd4-b1516f7c8ea2/mzaf_11199507833585772948.plus.aac.p.m4a",
+      "hasDeezerPreview": false
+    },
+    {
       "artist": "NEVER YOUNG BEACH",
       "title": "Dayo",
       "format": "7\"",
@@ -15030,5 +15049,5 @@
       "hasDeezerPreview": false
     }
   ],
-  "updatedAt": "2026-12-16T10:57:17.029Z"
+  "updatedAt": "2026-12-17T04:32:29.512Z"
 }
